@@ -1,11 +1,11 @@
 
-[Home](Home)
+* [Home](Home)
 
 ***
 
-[About](About)
-[Contact](Contact)
+* [About](About)
+* [Contact](Contact)
 
 ***
 
-[Footer](Footer)
+* [Footer](Footer)
